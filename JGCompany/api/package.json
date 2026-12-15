@@ -1,0 +1,12 @@
+{
+  "name": "jg-company-asaas-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend seguro de checkout e webhook Asaas da JG Company",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
